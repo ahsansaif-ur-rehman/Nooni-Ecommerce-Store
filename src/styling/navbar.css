@@ -1,0 +1,100 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+nav {
+  background-color: #e6e6e6d5;
+}
+
+.nav-cont {
+  display: flex;
+  width: 92%;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 auto;
+  height: 78px;
+}
+
+.nav-cont h1 {
+  font-weight: lighter;
+  font-size: clamp(32px, 5vw, 50px);
+  font-family: arial;
+}
+
+.nav-cont i {
+  font-size: 20px;
+}
+
+.fa-magnifying-glass {
+  margin-left: 24px;
+}
+
+.shoping-icon {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.shoping-icon i {
+  cursor: pointer;
+}
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 220px;
+  height: 100%;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  padding: 24px 16px;
+  gap: 6px;
+  z-index: 100;
+  transform: translateX(-240px);
+  transition: transform 0.35s ease;
+}
+
+.sidebar.open {
+  transform: translateX(0);
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.3);
+  z-index: 99;
+}
+
+ul li {
+  list-style-type: none;
+  font-family: arial;
+  font-size: clamp(18px, 4vw, 28px);
+  line-height: 50px;
+  text-align: center;
+  cursor: pointer;
+}
+
+.link {
+  color: black;
+  text-decoration: none;
+}
+
+.menu-btn {
+  border: none;
+  background-color: transparent;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+@media (max-width: 480px) {
+  .nav-cont {
+    width: 96%;
+  }
+
+  .fa-magnifying-glass {
+    margin-left: 14px;
+  }
+}

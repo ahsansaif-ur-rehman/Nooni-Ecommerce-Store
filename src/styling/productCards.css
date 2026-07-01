@@ -1,0 +1,62 @@
+.ProductCards {
+  margin-top: 60px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 20px 5%;
+}
+
+.card {
+  padding: 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: contain;
+}
+
+.card h3 {
+  flex: 1;
+  font-size: 0.9rem;
+  margin: 10px 0;
+}
+
+.btn-detail {
+  background-color: orange;
+  height: 40px;
+  width: 100%;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: auto;
+}
+
+.details {
+  color: black;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 480px) {
+  .ProductCards {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    padding: 16px 4%;
+  }
+
+  .card img {
+    height: 150px;
+  }
+}
+
+@media (max-width: 320px) {
+  .ProductCards {
+    grid-template-columns: 1fr;
+  }
+}
